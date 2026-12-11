@@ -20,3 +20,7 @@ Data engineer from Brazil, focused on **analytics engineering**. I turn legacy d
 ## Featured projects
 
 Coming soon: data projects with dbt, SQL, Tableau and Alteryx, built on public data.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/karen-kelly-garbim-dos-santos-225966ba)
